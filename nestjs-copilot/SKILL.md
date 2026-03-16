@@ -1,6 +1,6 @@
 ---
 name: nestjs-copilot
-description: Use this skill when the user asks to build, scaffold, generate, implement, or add features to a NestJS application. Triggers include: "build a NestJS app", "add a NestJS module", "create a controller", "create a service", "add an endpoint", "scaffold a feature", "implement this in NestJS", or any task involving NestJS architecture, modules, controllers, services, guards, interceptors, or DTOs. Use this skill for any NestJS implementation work, whether greenfield or additive.
+description: Use this skill when the user asks to build, scaffold, generate, implement, or add features to a NestJS application. Triggers include "build a NestJS app", "add a NestJS module", "create a controller", "create a service", "add an endpoint", "scaffold a feature", "implement this in NestJS", or any task involving NestJS architecture, modules, controllers, services, guards, interceptors, or DTOs. Use this skill for any NestJS implementation work, whether greenfield or additive.
 version: 1.0.0
 ---
 
